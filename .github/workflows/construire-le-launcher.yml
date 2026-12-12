@@ -1,0 +1,80 @@
+name: Construire le launcher
+
+# À lancer à la main depuis l'onglet "Actions" de GitHub quand tu veux publier une version du launcher.
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Numéro de version (1.0.0 la première fois, puis 1.0.1, 1.0.2…)'
+        required: true
+        default: '1.0.0'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Créer la page de téléchargement (release)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="v${{ inputs.version }}"
+          if ! gh release view "$TAG" --repo "${{ github.repository }}" > /dev/null 2>&1; then
+            gh release create "$TAG" --repo "${{ github.repository }}" --target "${{ github.sha }}" \
+              --title "Launcher ${{ inputs.version }}" \
+              --notes "Télécharge **Modpack-Copain-Setup.exe** (Windows) ou **Modpack-Copain.AppImage** (Linux)."
+          fi
+
+  build:
+    needs: release
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+        working-directory: launcher
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Configurer le launcher pour ce dépôt
+        run: |
+          node -e '
+            const fs = require("fs");
+            const cfg = JSON.parse(fs.readFileSync("config.json", "utf8"));
+            cfg.manifestUrl = "https://raw.githubusercontent.com/${{ github.repository }}/${{ github.event.repository.default_branch }}/pack/manifest.json";
+            fs.writeFileSync("config.json", JSON.stringify(cfg, null, 2));
+            const pkg = JSON.parse(fs.readFileSync("package.json", "utf8"));
+            pkg.version = "${{ inputs.version }}";
+            fs.writeFileSync("package.json", JSON.stringify(pkg, null, 2));
+          '
+          cat config.json
+
+      - name: Installer les dépendances
+        run: npm ci
+
+      - name: Construire
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          OWNER="${GITHUB_REPOSITORY%%/*}"
+          REPO="${GITHUB_REPOSITORY##*/}"
+          npx electron-builder --publish never \
+            -c.publish.provider=github -c.publish.owner="$OWNER" -c.publish.repo="$REPO"
+
+      - name: Envoyer sur la page de téléchargement
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          shopt -s nullglob
+          FILES=(dist/*.exe dist/*.blockmap dist/*.AppImage dist/latest*.yml)
+          ls -la "${FILES[@]}"
+          gh release upload "v${{ inputs.version }}" "${FILES[@]}" --clobber --repo "${{ github.repository }}"

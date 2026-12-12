@@ -1,0 +1,11 @@
+{
+  "name": "Modpack Copain",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.268",
+  "server": {
+    "host": "game-eu-01.berryheberg.com",
+    "port": 25835
+  },
+  "news": "Bienvenue sur le serveur ! Clique sur JOUER : les mods s'installent tout seuls et tu arrives directement sur le serveur.",
+  "strict": ["mods"]
+}

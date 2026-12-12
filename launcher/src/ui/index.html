@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+  <title>Modpack Copain</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="titlebar">
+    <div class="titlebar-name">Modpack Copain</div>
+    <div class="titlebar-buttons">
+      <button id="btn-min" title="Réduire">&#x2013;</button>
+      <button id="btn-close" class="close" title="Fermer">&#x2715;</button>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <svg class="cube" viewBox="0 0 300 330" aria-hidden="true">
+        <defs>
+          <linearGradient id="g-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#f5a524"/></linearGradient>
+        </defs>
+        <g stroke="rgba(0,0,0,0.3)" stroke-width="4" stroke-linejoin="round">
+          <path d="M150 15 L280 90 L150 165 L20 90 Z" fill="url(#g-top)"/>
+          <path d="M20 90 L150 165 L150 315 L20 240 Z" fill="#3a4256"/>
+          <path d="M150 165 L280 90 L280 240 L150 315 Z" fill="#283043"/>
+        </g>
+        <circle cx="122" cy="90" r="13" fill="#1f1708"/>
+        <circle cx="178" cy="90" r="13" fill="#1f1708"/>
+        <path d="M126 108 Q150 126 174 108" stroke="#1f1708" stroke-width="7" fill="none" stroke-linecap="round"/>
+      </svg>
+      <h1 id="pack-name">Modpack Copain</h1>
+      <div class="chips">
+        <span class="chip" id="chip-status"><i class="dot"></i><span>Serveur…</span></span>
+        <span class="chip" id="chip-version">NeoForge</span>
+        <span class="chip" id="chip-mods">– mods</span>
+      </div>
+      <p class="news" id="news"></p>
+      <div class="banner hidden" id="banner"></div>
+    </section>
+
+    <footer class="bar">
+      <div class="account" id="account">
+        <img id="avatar" alt="" />
+        <div class="account-text">
+          <span class="account-label" id="account-label">Pas connecté</span>
+          <button class="link" id="btn-account">Se connecter</button>
+        </div>
+      </div>
+
+      <div class="progress-zone">
+        <div class="progress-label" id="progress-label">Prêt à jouer.</div>
+        <div class="progress"><div class="progress-fill" id="progress-fill"></div></div>
+      </div>
+
+      <button class="icon-btn" id="btn-settings" title="Réglages">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3.3h-4l-.4 2.6a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.6 7.6 0 0 0 0 2l-2.2 1.6 2 3.5 2.5-1a7.4 7.4 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.4 7.4 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg>
+      </button>
+      <button class="play" id="btn-play">JOUER</button>
+    </footer>
+  </main>
+
+  <div class="modal hidden" id="settings">
+    <div class="modal-card">
+      <h2>Réglages</h2>
+      <label class="field">
+        <span>Mémoire allouée au jeu : <b id="ram-value">4 Go</b></span>
+        <input type="range" id="ram" min="2048" max="16384" step="512" />
+        <small id="ram-hint"></small>
+      </label>
+      <label class="check">
+        <input type="checkbox" id="hide-on-launch" />
+        <span>Cacher le launcher pendant que je joue</span>
+      </label>
+      <div class="modal-actions">
+        <button class="secondary" id="btn-open-game">Ouvrir le dossier du jeu</button>
+        <button class="secondary" id="btn-open-logs">Ouvrir les journaux</button>
+        <button class="secondary danger" id="btn-repair">Réparer l'installation</button>
+      </div>
+      <div class="modal-footer">
+        <span class="muted" id="app-version"></span>
+        <button class="primary" id="btn-settings-close">Fermer</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

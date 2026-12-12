@@ -1,0 +1,58 @@
+{
+  "name": "modpack-copain-launcher",
+  "productName": "Modpack Copain",
+  "version": "1.0.0",
+  "description": "Launcher du serveur Modpack Copain (NeoForge 1.21.1)",
+  "author": "Modpack Copain",
+  "license": "MIT",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder",
+    "dist:win": "electron-builder --win",
+    "dist:linux": "electron-builder --linux"
+  },
+  "dependencies": {
+    "adm-zip": "^0.6.1",
+    "electron-updater": "^6.8.11",
+    "msmc": "^5.0.5"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "fr.modpackcopain.launcher",
+    "productName": "Modpack Copain",
+    "files": [
+      "src/**/*",
+      "config.json",
+      "build/icon.png",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.png",
+      "artifactName": "Modpack-Copain-Setup.${ext}"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Modpack Copain"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "build/icon.png",
+      "category": "Game",
+      "artifactName": "Modpack-Copain.${ext}",
+      "syncDesktopName": true
+    }
+  },
+  "desktopName": "modpack-copain.desktop"
+}

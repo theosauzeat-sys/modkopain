@@ -1,0 +1,43 @@
+name: Mettre à jour la liste des mods
+
+# Se lance tout seul dès que tu ajoutes, modifies ou supprimes un fichier dans pack/.
+on:
+  push:
+    paths:
+      - 'pack/**'
+      - '!pack/manifest.json'
+      - 'tools/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: manifest
+  cancel-in-progress: false
+
+jobs:
+  manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Générer manifest.json
+        run: node tools/generate-manifest.js --base-url "https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}/pack/"
+
+      - name: Enregistrer la nouvelle liste
+        run: |
+          if git diff --quiet -- pack/manifest.json; then
+            echo "La liste est déjà à jour."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pack/manifest.json
+          git commit -m "Mise à jour automatique de la liste des mods"
+          git pull --rebase
+          git push
