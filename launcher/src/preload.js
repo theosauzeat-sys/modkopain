@@ -4,6 +4,8 @@ contextBridge.exposeInMainWorld('launcher', {
   init: () => ipcRenderer.invoke('init'),
   packInfo: () => ipcRenderer.invoke('pack-info'),
   login: () => ipcRenderer.invoke('login'),
+  getPlaytime: (uuid) => ipcRenderer.invoke('get-playtime', uuid),
+  onPlaytime: (cb) => ipcRenderer.on('playtime', (_e, p) => cb(p)),
   logout: () => ipcRenderer.invoke('logout'),
   play: () => ipcRenderer.invoke('play'),
   saveSettings: (s) => ipcRenderer.invoke('save-settings', s),

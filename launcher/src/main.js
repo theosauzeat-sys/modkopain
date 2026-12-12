@@ -10,6 +10,7 @@ const { ensureVanilla, ensureNeoForge, launch } = require('./core/minecraft');
 const { fetchManifest, syncPack } = require('./core/sync');
 const { pingServer, ensureServerInList } = require('./core/server');
 
+
 const config = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'config.json'), 'utf8'));
 // Pour tester avec une autre liste de mods : variable d'environnement MODPACK_MANIFEST_URL.
 if (process.env.MODPACK_MANIFEST_URL) config.manifestUrl = process.env.MODPACK_MANIFEST_URL;
@@ -19,6 +20,7 @@ const ROOT = path.join(process.platform === 'win32' ? app.getPath('appData') : o
 const GAME_DIR = path.join(ROOT, 'instance');
 const LOG_DIR = path.join(ROOT, 'logs');
 const SETTINGS_FILE = path.join(ROOT, 'launcher-settings.json');
+const PLAYTIME_FILE = path.join(ROOT, 'temps-de-jeu.json');
 
 let win = null;
 let busy = false;
@@ -30,12 +32,43 @@ let logStream = null;
 const totalRamMb = Math.floor(os.totalmem() / 1024 / 1024);
 const defaultMemory = Math.max(2048, Math.min(6144, Math.floor((totalRamMb * 0.5) / 512) * 512));
 
+const DEFAULT_SETTINGS = { memoryMb: defaultMemory, hideOnLaunch: true, javaArgs: '', showPlaytime: true };
+
 function loadSettings() {
   try {
-    return { memoryMb: defaultMemory, hideOnLaunch: true, ...JSON.parse(fs.readFileSync(SETTINGS_FILE, 'utf8')) };
+    return { ...DEFAULT_SETTINGS, ...JSON.parse(fs.readFileSync(SETTINGS_FILE, 'utf8')) };
   } catch {
-    return { memoryMb: defaultMemory, hideOnLaunch: true };
+    return { ...DEFAULT_SETTINGS };
   }
+}
+
+// Découpe le texte des arguments Java en respectant les guillemets : -Dx="a b" devient -Dx=a b.
+function parseJavaArgs(text) {
+  const tokens = (text || '').match(/(?:[^\s"']+|"[^"]*"|'[^']*')+/g) || [];
+  return tokens.map((t) => t.replace(/"([^"]*)"|'([^']*)'/g, (_m, a, b) => (a ?? b)));
+}
+
+// ---------- Temps de jeu (compté par compte Minecraft, sur ce PC) ----------
+
+function loadPlaytime() {
+  try {
+    return JSON.parse(fs.readFileSync(PLAYTIME_FILE, 'utf8'));
+  } catch {
+    return {};
+  }
+}
+
+function addPlaytime(uuid, ms) {
+  if (!uuid || ms <= 0) return 0;
+  const all = loadPlaytime();
+  all[uuid] = (all[uuid] || 0) + ms;
+  fs.mkdirSync(ROOT, { recursive: true });
+  fs.writeFileSync(PLAYTIME_FILE, JSON.stringify(all, null, 2));
+  return all[uuid];
+}
+
+function getPlaytime(uuid) {
+  return (uuid && loadPlaytime()[uuid]) || 0;
 }
 
 function saveSettings(s) {
@@ -109,6 +142,7 @@ ipcMain.handle('install-update', () => {
 
 ipcMain.handle('init', () => ({
   account: auth.currentAccount(),
+  playtimeMs: getPlaytime(auth.currentAccount()?.uuid),
   settings: loadSettings(),
   appVersion: app.getVersion(),
   totalRamMb,
@@ -136,11 +170,15 @@ ipcMain.handle('login', async () => {
   return { name: a.name, uuid: a.uuid };
 });
 
+ipcMain.handle('get-playtime', (_e, uuid) => getPlaytime(uuid));
+
 ipcMain.handle('logout', () => auth.logout());
 
 ipcMain.handle('save-settings', (_e, s) => {
   const merged = { ...loadSettings(), ...s };
   merged.memoryMb = Math.max(1024, Math.min(totalRamMb - 1024, Number(merged.memoryMb) || defaultMemory));
+  merged.javaArgs = String(merged.javaArgs || '').replace(/[\r\n]+/g, ' ').trim().slice(0, 2000);
+  merged.showPlaytime = merged.showPlaytime !== false;
   saveSettings(merged);
   return merged;
 });
@@ -200,6 +238,7 @@ ipcMain.handle('play', async () => {
       javaExe: javaExecutable(javaDir),
       account,
       memoryMb: settings.memoryMb,
+      extraJvmArgs: parseJavaArgs(settings.javaArgs),
       server,
       appVersion: app.getVersion(),
       log,
@@ -207,12 +246,23 @@ ipcMain.handle('play', async () => {
 
     gameRunning = true;
     const startedAt = Date.now();
+    // Temps de jeu : enregistré chaque minute (pour ne rien perdre si le PC s'éteint d'un coup).
+    let lastTick = startedAt;
+    const tick = () => {
+      const now = Date.now();
+      const total = addPlaytime(account.uuid, now - lastTick);
+      lastTick = now;
+      send('playtime', { uuid: account.uuid, ms: total });
+    };
+    const playtimeTimer = setInterval(tick, 60000);
     proc.stdout.on('data', (d) => log(d.toString()));
     proc.stderr.on('data', (d) => log(d.toString()));
     send('game-state', { running: true });
     if (settings.hideOnLaunch) setTimeout(() => gameRunning && win && win.hide(), 4000);
 
     proc.on('close', (code) => {
+      clearInterval(playtimeTimer);
+      tick();
       gameRunning = false;
       log(`\n[launcher] Le jeu s'est arrêté (code ${code}).\n`);
       if (win && !win.isDestroyed()) win.show();
@@ -220,6 +270,7 @@ ipcMain.handle('play', async () => {
       send('game-state', { running: false, crashed, code, quick: Date.now() - startedAt < 60000 });
     });
     proc.on('error', (e) => {
+      clearInterval(playtimeTimer);
       gameRunning = false;
       if (win && !win.isDestroyed()) win.show();
       send('game-state', { running: false, crashed: true, message: e.message });

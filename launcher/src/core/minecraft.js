@@ -248,7 +248,7 @@ function collectArgs(list, vars, features) {
 /**
  * Prépare et lance le jeu. Renvoie le processus Java.
  */
-async function launch({ root, gameDir, mcVersion, versionId, javaExe, account, memoryMb, server, appVersion, log }) {
+async function launch({ root, gameDir, mcVersion, versionId, javaExe, account, memoryMb, extraJvmArgs = [], server, appVersion, log }) {
   const vanilla = await readJson(path.join(root, 'versions', mcVersion, `${mcVersion}.json`));
   const child = await readJson(path.join(root, 'versions', versionId, `${versionId}.json`));
   const version = child.inheritsFrom ? mergeVersions(child, vanilla) : vanilla;
@@ -312,7 +312,13 @@ async function launch({ root, gameDir, mcVersion, versionId, javaExe, account, m
     is_quick_play_multiplayer: Boolean(server),
   };
 
-  const jvmArgs = [`-Xmx${memoryMb}M`, `-Xms${Math.min(1024, memoryMb)}M`, ...collectArgs(version.arguments.jvm, vars, features)];
+  // Les arguments perso du joueur viennent après la mémoire : un -Xmx perso l'emporte donc sur le curseur.
+  const jvmArgs = [
+    `-Xmx${memoryMb}M`,
+    `-Xms${Math.min(1024, memoryMb)}M`,
+    ...extraJvmArgs,
+    ...collectArgs(version.arguments.jvm, vars, features),
+  ];
   const gameArgs = collectArgs(version.arguments.game, vars, features);
 
   // Les arguments Java (dont le très long classpath) passent par un fichier @argfile :

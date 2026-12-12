@@ -4,7 +4,21 @@ const api = window.launcher;
 const PLACEHOLDER_AVATAR =
   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Crect width='8' height='8' fill='%23262a36'/%3E%3Crect x='2' y='1' width='4' height='4' fill='%23464c5c'/%3E%3Crect x='1' y='5' width='6' height='3' fill='%23464c5c'/%3E%3C/svg%3E";
 
-let state = { account: null, settings: null, busy: false, playing: false, configured: true };
+let state = { account: null, settings: null, busy: false, playing: false, configured: true, playtimeMs: 0 };
+
+function formatPlaytime(ms) {
+  const totalMin = Math.floor(ms / 60000);
+  const h = Math.floor(totalMin / 60);
+  const m = totalMin % 60;
+  if (h === 0) return `${m} min de jeu`;
+  return `${h} h ${String(m).padStart(2, '0')} de jeu`;
+}
+
+function renderPlaytime() {
+  const show = state.account && state.settings && state.settings.showPlaytime !== false;
+  $('chip-playtime').classList.toggle('hidden', !show);
+  $('playtime-text').textContent = formatPlaytime(state.playtimeMs);
+}
 
 // Les erreurs venant du processus principal arrivent avec un préfixe technique : on le retire.
 function cleanError(e) {
@@ -58,6 +72,10 @@ function renderAccount() {
   if (a) {
     $('account-label').textContent = a.name;
     $('btn-account').textContent = 'Se déconnecter';
+    api.getPlaytime(a.uuid).then((ms) => {
+      state.playtimeMs = ms;
+      renderPlaytime();
+    });
     $('avatar').onerror = () => ($('avatar').src = PLACEHOLDER_AVATAR);
     $('avatar').src = `https://mc-heads.net/avatar/${a.uuid}/88`;
   } else {
@@ -65,6 +83,7 @@ function renderAccount() {
     $('btn-account').textContent = 'Se connecter avec Microsoft';
     $('avatar').src = PLACEHOLDER_AVATAR;
   }
+  renderPlaytime();
   renderPlay();
 }
 
@@ -134,6 +153,13 @@ async function play() {
 
 api.onProgress((p) => setProgress(p));
 
+api.onPlaytime(({ uuid, ms }) => {
+  if (state.account && state.account.uuid === uuid) {
+    state.playtimeMs = ms;
+    renderPlaytime();
+  }
+});
+
 api.onGameState((s) => {
   state.playing = s.running;
   if (s.running) {
@@ -184,7 +210,14 @@ function updateRamLabel() {
 }
 $('btn-settings').onclick = () => $('settings').classList.remove('hidden');
 $('btn-settings-close').onclick = async () => {
-  state.settings = await api.saveSettings({ memoryMb: Number($('ram').value), hideOnLaunch: $('hide-on-launch').checked });
+  state.settings = await api.saveSettings({
+    memoryMb: Number($('ram').value),
+    hideOnLaunch: $('hide-on-launch').checked,
+    javaArgs: $('java-args').value,
+    showPlaytime: $('show-playtime').checked,
+  });
+  $('java-args').value = state.settings.javaArgs;
+  renderPlaytime();
   $('settings').classList.add('hidden');
 };
 $('ram').oninput = updateRamLabel;
@@ -212,6 +245,9 @@ $('btn-repair').onclick = async () => {
   $('ram').value = String(Math.min(init.settings.memoryMb, maxRam));
   $('ram-hint').textContent = `Ton PC a ${(init.totalRamMb / 1024).toFixed(0)} Go de RAM. 6 à 8 Go conseillés pour un gros modpack.`;
   $('hide-on-launch').checked = init.settings.hideOnLaunch;
+  $('show-playtime').checked = init.settings.showPlaytime !== false;
+  $('java-args').value = init.settings.javaArgs || '';
+  state.playtimeMs = init.playtimeMs || 0;
   updateRamLabel();
   renderAccount();
   if (!init.configured) {

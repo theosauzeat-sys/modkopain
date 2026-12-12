@@ -109,9 +109,17 @@ Les réglages perso (touches, graphismes : `options.txt`) ne sont jamais touché
 Ça marche aussi pour d'autres dossiers : `pack/resourcepacks/`, `pack/shaderpacks/`, `pack/kubejs/`, etc.
 Seul `mods/` est « strict » (les fichiers en trop y sont supprimés). Pour rendre un autre dossier strict, ajoute-le dans `"strict"`.
 
-## 5. Modifier le launcher lui-même
+## 5. Réglages disponibles pour tes potes (⚙️)
 
-L'apparence est dans `launcher/src/ui/` (`index.html`, `style.css`) et l'icône dans `launcher/build/icon.png` (512×512).
+- **Mémoire** : un curseur (6 à 8 Go conseillés pour un gros modpack).
+- **Arguments Java** (avancé) : des options Java en plus, par exemple `-XX:+UseZGC -XX:+ZGenerational`.
+  Un `-Xmx` écrit ici remplace la valeur du curseur. En cas de souci, vider le champ remet tout par défaut.
+- **Temps de jeu** : affiché sur la page d'accueil, compté par compte Minecraft sur ce PC
+  (fichier `temps-de-jeu.json` dans le dossier du jeu). On peut le masquer dans les réglages.
+
+## 6. Modifier le launcher lui-même
+
+L'apparence est dans `launcher/src/ui/` (`index.html`, `style.css`) et l'icône dans `launcher/build/icon.png` (PNG carré, idéalement 512×512).
 Après une modification, relance **Actions → Construire le launcher** avec un numéro **plus grand** (`1.0.1`, `1.0.2`…).
 Les launchers déjà installés **se mettent à jour tout seuls** : un bouton « Redémarrer et mettre à jour » apparaît.
 
