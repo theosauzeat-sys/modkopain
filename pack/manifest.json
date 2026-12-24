@@ -13,529 +13,541 @@
   "files": [
     {
       "path": "mods/AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/AmbientSounds_NEOFORGE_v6.3.12_mc1.21.1.jar",
       "sha1": "a42d4acc12584c8c3ffffcf02c9c4cc32bc60c6e",
       "size": 84815916
     },
     {
       "path": "mods/appleskin-neoforge-mc1.21-3.0.9.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/appleskin-neoforge-mc1.21-3.0.9.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/appleskin-neoforge-mc1.21-3.0.9.jar",
       "sha1": "81cf0e668f991f83ac8820c386fbd6c9c3602246",
       "size": 75804
     },
     {
       "path": "mods/architectury-13.0.12-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/architectury-13.0.12-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/architectury-13.0.12-neoforge.jar",
       "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
       "size": 584731
     },
     {
       "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
       "sha1": "80bcb46057b0f7b8c0e4995f5408d894af994257",
       "size": 122050
     },
     {
       "path": "mods/balm-neoforge-1.21.1-21.0.68.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/balm-neoforge-1.21.1-21.0.68.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/balm-neoforge-1.21.1-21.0.68.jar",
       "sha1": "be8a1146d9d551edb115096c3045711360775fb0",
       "size": 786009
     },
     {
       "path": "mods/beautify-neoforge-1.21.1-2.0.2.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/beautify-neoforge-1.21.1-2.0.2.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/beautify-neoforge-1.21.1-2.0.2.jar",
       "sha1": "936dc981f243c4606376ba7d6f03798e0b5a6871",
       "size": 932199
     },
     {
       "path": "mods/bookofdragons-1.4.2-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/bookofdragons-1.4.2-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/bookofdragons-1.4.2-1.21.1.jar",
       "sha1": "71a874cb55e5b2a9072e9e7639ad4ccb0e12a096",
       "size": 13711192
     },
     {
       "path": "mods/bookshelf-neoforge-1.21.1-21.1.81.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/bookshelf-neoforge-1.21.1-21.1.81.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/bookshelf-neoforge-1.21.1-21.1.81.jar",
       "sha1": "efc4cda6da4dd879f24d057ed0a6413764c9ba40",
       "size": 328813
     },
     {
       "path": "mods/BorderlessWindowedVulkan-1.21-26.3-1.1.4.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/BorderlessWindowedVulkan-1.21-26.3-1.1.4.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/BorderlessWindowedVulkan-1.21-26.3-1.1.4.jar",
       "sha1": "877f9425f6331c2ba5c5ad71461c447afc78fbf7",
       "size": 38034
     },
     {
       "path": "mods/buildprint-neoforge-0.2.0+1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/buildprint-neoforge-0.2.0%2B1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/buildprint-neoforge-0.2.0%2B1.21.1.jar",
       "sha1": "b875d71b70b78f04eb08c8cfe97824ae9a07c64e",
       "size": 5367964
     },
     {
       "path": "mods/Chimes-v2.1.1-1.21.1-NeoForge.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/Chimes-v2.1.1-1.21.1-NeoForge.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/Chimes-v2.1.1-1.21.1-NeoForge.jar",
       "sha1": "991e81741231b73b2cd3cbe9ab41e73cbe99d7be",
       "size": 12478373
     },
     {
+      "path": "mods/Chunky-NeoForge-1.4.23.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/Chunky-NeoForge-1.4.23.jar",
+      "sha1": "ab0c74743a653020fe2dfc4986b43e893947f3e9",
+      "size": 340572
+    },
+    {
       "path": "mods/cloth-config-15.0.140-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/cloth-config-15.0.140-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/cloth-config-15.0.140-neoforge.jar",
       "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
       "size": 1163890
     },
     {
       "path": "mods/connector-2.0.0-beta.17+1.21.1-full.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/connector-2.0.0-beta.17%2B1.21.1-full.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/connector-2.0.0-beta.17%2B1.21.1-full.jar",
       "sha1": "15e652d3628b1bcb644b93576fcab154496f770a",
       "size": 4573244
     },
     {
       "path": "mods/continuity-3.0.0+1.21.neoforge.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/continuity-3.0.0%2B1.21.neoforge.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/continuity-3.0.0%2B1.21.neoforge.jar",
       "sha1": "0aecd2d043ac25299254623fafdd9129ab2ba9c2",
       "size": 1014626
     },
     {
       "path": "mods/cosycritters-0.3.3+1.21.1-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/cosycritters-0.3.3%2B1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/cosycritters-0.3.3%2B1.21.1-neoforge.jar",
       "sha1": "845665cf417af0c8a10714c1691c5ba5c86f99d6",
       "size": 99302
     },
     {
       "path": "mods/CraterLib-Neoforge-1.21-3.1.3.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/CraterLib-Neoforge-1.21-3.1.3.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/CraterLib-Neoforge-1.21-3.1.3.jar",
       "sha1": "b20a3a2ada7f1dbd6e6413e6a287a12f1b53ff66",
       "size": 1485401
     },
     {
       "path": "mods/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/CreativeCore_NEOFORGE_v2.13.58_mc1.21.1.jar",
       "sha1": "2ca5500e5dfb66a074dd80a7569fdfe866c18b24",
       "size": 1245564
     },
     {
       "path": "mods/curios-neoforge-9.6.1-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/curios-neoforge-9.6.1-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/curios-neoforge-9.6.1-1.21.1.jar",
       "sha1": "0655348ff267e114dff016332ea7ed4527b43284",
       "size": 411934
     },
     {
       "path": "mods/deeperdarker-neoforge-1.21.1-1.4.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/deeperdarker-neoforge-1.21.1-1.4.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/deeperdarker-neoforge-1.21.1-1.4.1.jar",
       "sha1": "b6094adde68bd4b909bc75c64901e1f3fb99ad8f",
       "size": 3906057
     },
     {
       "path": "mods/diegesis-neoforge-1.21.1-1.0.0-beta.24.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/diegesis-neoforge-1.21.1-1.0.0-beta.24.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/diegesis-neoforge-1.21.1-1.0.0-beta.24.jar",
       "sha1": "80caec5009329b42cb938e66efe20660e872ed02",
       "size": 1924004
     },
     {
+      "path": "mods/DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar",
+      "sha1": "796018fcae060183766e11ae803f8064c722b9e3",
+      "size": 30336220
+    },
+    {
       "path": "mods/dungeons-and-taverns-v4.4.4.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/dungeons-and-taverns-v4.4.4.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/dungeons-and-taverns-v4.4.4.jar",
       "sha1": "249a5bdd0e8622b8a11f88758e6f5fd5fda036a3",
       "size": 24859622
     },
     {
       "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/dynamic-fps-3.11.4%2Bminecraft-1.21.0-neoforge.jar",
       "sha1": "35b17e95b2b65930116ccc83e0cc358ac1bfcf9e",
       "size": 220193
     },
     {
       "path": "mods/dynamicsurroundings-neoforge-1.21.1-0.4.9.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/dynamicsurroundings-neoforge-1.21.1-0.4.9.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/dynamicsurroundings-neoforge-1.21.1-0.4.9.jar",
       "sha1": "4749b3b71788d1fed79964a73a2244da39263189",
       "size": 15731430
     },
     {
       "path": "mods/enchdesc-neoforge-1.21.1-21.1.11.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/enchdesc-neoforge-1.21.1-21.1.11.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/enchdesc-neoforge-1.21.1-21.1.11.jar",
       "sha1": "4d453df785ac21e0e7389cba949f4fa460c3e267",
       "size": 82648
     },
     {
       "path": "mods/entity_model_features-3.3.16-1.21-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/entity_model_features-3.3.16-1.21-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/entity_model_features-3.3.16-1.21-neoforge.jar",
       "sha1": "9dc39cdc82d9aafc873674f066031eaa0da6da48",
       "size": 675554
     },
     {
       "path": "mods/entity_texture_features-7.2.9-1.21-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/entity_texture_features-7.2.9-1.21-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/entity_texture_features-7.2.9-1.21-neoforge.jar",
       "sha1": "1a9aa04a0ea6ecb5df373da5e1ae4b9577b70f67",
       "size": 819867
     },
     {
       "path": "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/entityculling-neoforge-1.12.3-mc1.21.1.jar",
       "sha1": "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604",
       "size": 1526850
     },
     {
       "path": "mods/Explorify v1.6.6.mod.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/Explorify%20v1.6.6.mod.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/Explorify%20v1.6.6.mod.jar",
       "sha1": "d7b21626ad33d898536634764cec6c9a8cd55063",
       "size": 775401
     },
     {
       "path": "mods/FallingLeavesPlus-v21.1.2-mc1.21.1-NeoForge.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/FallingLeavesPlus-v21.1.2-mc1.21.1-NeoForge.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/FallingLeavesPlus-v21.1.2-mc1.21.1-NeoForge.jar",
       "sha1": "3d81f5c5a86745b04288074421771625afc03594",
       "size": 127119
     },
     {
       "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/FarmersDelight-1.21.1-1.3.4.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/FarmersDelight-1.21.1-1.3.4.jar",
       "sha1": "27675ddfcb8cc37e6ea1ab6c15051c7949d94657",
       "size": 3160490
     },
     {
       "path": "mods/faunaengine-1.3+1.21.1-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/faunaengine-1.3%2B1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/faunaengine-1.3%2B1.21.1-neoforge.jar",
       "sha1": "6895a5e4324930dd9538cff249fde2e434f67e58",
       "size": 3819422
     },
     {
       "path": "mods/ferritecore-7.0.3-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/ferritecore-7.0.3-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/ferritecore-7.0.3-neoforge.jar",
       "sha1": "9563692efb708b6b568df27a01ec52f6311928ef",
       "size": 121559
     },
     {
       "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-NeoForge.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/ForgeConfigAPIPort-v21.1.6-1.21.1-NeoForge.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/ForgeConfigAPIPort-v21.1.6-1.21.1-NeoForge.jar",
       "sha1": "14f2dd9f43254b8c06af04b6f0c8ae5192f658b5",
       "size": 104654
     },
     {
       "path": "mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/forgified-fabric-api-0.116.15%2B2.3.6%2B1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/forgified-fabric-api-0.116.15%2B2.3.6%2B1.21.1.jar",
       "sha1": "1fe1ca9f440cd30c86186e42505694b70ececc11",
       "size": 5612888
     },
     {
       "path": "mods/freecam-neoforge-1.3.0+mc1.21.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/freecam-neoforge-1.3.0%2Bmc1.21.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/freecam-neoforge-1.3.0%2Bmc1.21.jar",
       "sha1": "428eee42f39e6f4c36a3fed2fc127ee9cbd5fa0c",
       "size": 1137632
     },
     {
       "path": "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar",
       "sha1": "aa04a2ddbce2f50b21d667d2f3e589f9e043e472",
       "size": 2392720
     },
     {
       "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/geckolib-neoforge-1.21.1-4.9.6.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/geckolib-neoforge-1.21.1-4.9.6.jar",
       "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
       "size": 639024
     },
     {
       "path": "mods/grassiergrass-neoforge-1.4.5+mc1.21.1.jar.disabled",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/grassiergrass-neoforge-1.4.5%2Bmc1.21.1.jar.disabled",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/grassiergrass-neoforge-1.4.5%2Bmc1.21.1.jar.disabled",
       "sha1": "679fa7d59ef34fc9a28534d6d9f2b227c9033719",
       "size": 2350729
     },
     {
       "path": "mods/handson_delight-neoforge-1.21.1-1.9.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/handson_delight-neoforge-1.21.1-1.9.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/handson_delight-neoforge-1.21.1-1.9.1.jar",
       "sha1": "fb1930076b0fa4de617a7780ed3e8d7849cf6618",
       "size": 2191999
     },
     {
       "path": "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/ImmediatelyFast-NeoForge-1.6.15%2B1.21.1.jar",
       "sha1": "f991166f7c82b493481c876e3c83c9fac4159671",
       "size": 368896
     },
     {
       "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar",
       "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
       "size": 2540723
     },
     {
       "path": "mods/jei-1.21.1-neoforge-19.76.1.484.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/jei-1.21.1-neoforge-19.76.1.484.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/jei-1.21.1-neoforge-19.76.1.484.jar",
       "sha1": "fddcd847175d82282d6f406c9efa3ff1a95b71de",
       "size": 7104181
     },
     {
       "path": "mods/kotlinforforge-5.13.0-all.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/kotlinforforge-5.13.0-all.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/kotlinforforge-5.13.0-all.jar",
       "sha1": "b1d5563f4e3db9ec4a4a2b371560aa171d6de237",
       "size": 7364729
     },
     {
       "path": "mods/lambdynamiclights-4.8.12+1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/lambdynamiclights-4.8.12%2B1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/lambdynamiclights-4.8.12%2B1.21.1.jar",
       "sha1": "cd1eb6e8f291c73a8ab8c694634348a99b6678f3",
       "size": 2023379
     },
     {
       "path": "mods/letsdo-bakery-neoforge-2.1.12.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/letsdo-bakery-neoforge-2.1.12.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/letsdo-bakery-neoforge-2.1.12.jar",
       "sha1": "6eb1920c3d5ee018a344a0fa8595768cd2314078",
       "size": 1087926
     },
     {
       "path": "mods/letsdo-brewery-neoforge-2.1.15.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/letsdo-brewery-neoforge-2.1.15.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/letsdo-brewery-neoforge-2.1.15.jar",
       "sha1": "6803e920e04516e4059b25fe0b07e64fe339a459",
       "size": 1675265
     },
     {
       "path": "mods/letsdo-farm_and_charm-neoforge-1.1.31.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/letsdo-farm_and_charm-neoforge-1.1.31.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/letsdo-farm_and_charm-neoforge-1.1.31.jar",
       "sha1": "8538f45d72eb7d17107b06561eced5e6fee238a8",
       "size": 2881634
     },
     {
       "path": "mods/letsdo-foundation-neoforge-1.1.0.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/letsdo-foundation-neoforge-1.1.0.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/letsdo-foundation-neoforge-1.1.0.jar",
       "sha1": "48ee531fe6830bfb715d3de3ae64686e570cf034",
       "size": 784047
     },
     {
       "path": "mods/letsdo-furniture-neoforge-1.1.11.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/letsdo-furniture-neoforge-1.1.11.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/letsdo-furniture-neoforge-1.1.11.jar",
       "sha1": "b01553e7f8ee2b2a96c42df0f0cbd93a48127558",
       "size": 4096125
     },
     {
       "path": "mods/letsdo-herbalbrews-neoforge-1.1.4.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/letsdo-herbalbrews-neoforge-1.1.4.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/letsdo-herbalbrews-neoforge-1.1.4.jar",
       "sha1": "22cddc92a7bca8d9816de608355a8329566e44cb",
       "size": 760078
     },
     {
       "path": "mods/letsdo-lilis_pottery-neoforge-1.0.3.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/letsdo-lilis_pottery-neoforge-1.0.3.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/letsdo-lilis_pottery-neoforge-1.0.3.jar",
       "sha1": "e44c6b4b3f67eb627a5ef221e15704bcc8b558b3",
       "size": 893592
     },
     {
       "path": "mods/letsdo-vinery-neoforge-1.5.6.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/letsdo-vinery-neoforge-1.5.6.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/letsdo-vinery-neoforge-1.5.6.jar",
       "sha1": "2e2866ba9abdfff57509b291b76567054e1d5065",
       "size": 2570708
     },
     {
       "path": "mods/letsdo-wok_and_bowl-neoforge-1.0.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/letsdo-wok_and_bowl-neoforge-1.0.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/letsdo-wok_and_bowl-neoforge-1.0.1.jar",
       "sha1": "42ee0c8300772a3e0cd49498355786988e239ea2",
       "size": 898083
     },
     {
       "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/lithium-neoforge-0.15.4%2Bmc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/lithium-neoforge-0.15.4%2Bmc1.21.1.jar",
       "sha1": "97212e45c963730bbfc7c44780df99317814c21b",
       "size": 774220
     },
     {
       "path": "mods/lithostitched-1.8.1-neoforge-21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/lithostitched-1.8.1-neoforge-21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/lithostitched-1.8.1-neoforge-21.1.jar",
       "sha1": "88cdded5b617e19b4d2676948b5550699de23578",
       "size": 1023751
     },
     {
       "path": "mods/livinghorizons-neoforge-1.14.3-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/livinghorizons-neoforge-1.14.3-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/livinghorizons-neoforge-1.14.3-1.21.1.jar",
       "sha1": "5f07b74b397b6f7d192a8db2562d0b6f52ab1ac0",
       "size": 13680635
     },
     {
       "path": "mods/maps3d_1.2.5-1.21.1-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/maps3d_1.2.5-1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/maps3d_1.2.5-1.21.1-neoforge.jar",
       "sha1": "0ff75e23c279d3c8a8f453ca13260af01175c4d6",
       "size": 198869
     },
     {
       "path": "mods/mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/mezz_config-1.21.1-neoforge-0.7.3-standalone.jar",
       "sha1": "8ea0f578e4554ac5283ad33accfe0eb145a4e910",
       "size": 347845
     },
     {
       "path": "mods/modernfix-neoforge-5.28.0+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
       "sha1": "394ceee6751bb4139972337828d6b2fb61272a85",
       "size": 643128
     },
     {
       "path": "mods/moreculling-neoforge-1.21.1-1.0.11.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/moreculling-neoforge-1.21.1-1.0.11.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/moreculling-neoforge-1.21.1-1.0.11.jar",
       "sha1": "ea5ea2c826af8d8d4682d6cd867acb8e8ea983e7",
       "size": 337255
     },
     {
       "path": "mods/naturalist-2.0.7-neoforge-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/naturalist-2.0.7-neoforge-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/naturalist-2.0.7-neoforge-1.21.1.jar",
       "sha1": "a7f9f6d9991880c377d2248af5c1ea05a0aa1039",
       "size": 11347884
     },
     {
       "path": "mods/owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/owo-lib-neoforge-0.12.15.6-beta.1%2B1.21.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/owo-lib-neoforge-0.12.15.6-beta.1%2B1.21.jar",
       "sha1": "3a7f843ce3a4d24f8765a74bc5dde914b316b992",
       "size": 1223197
     },
     {
       "path": "mods/prickle-neoforge-1.21.1-21.1.11.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/prickle-neoforge-1.21.1-21.1.11.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/prickle-neoforge-1.21.1-21.1.11.jar",
       "sha1": "5174059ecf97340a0de5ef211b938de26c4eaa36",
       "size": 84812
     },
     {
       "path": "mods/punchy-3.2c-neoforge-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/punchy-3.2c-neoforge-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/punchy-3.2c-neoforge-1.21.1.jar",
       "sha1": "531ec97da41bab8212ba3dbae4525bfea9e908be",
       "size": 4196618
     },
     {
       "path": "mods/punchy-moves-1.1-neoforge-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/punchy-moves-1.1-neoforge-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/punchy-moves-1.1-neoforge-1.21.1.jar",
       "sha1": "26d98904f3c93b619f9d7b58ed43e6f9e00f2c00",
       "size": 1283500
     },
     {
       "path": "mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/puzzleslib-v21.1.66-mc1.21.1%2Bneoforge.jar",
       "sha1": "fd584167f1277aef5411a98a22390c65cabe6e07",
       "size": 1451120
     },
     {
       "path": "mods/SimpleRPC-4.1.4.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/SimpleRPC-4.1.4.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/SimpleRPC-4.1.4.jar",
       "sha1": "fe7e47214681cd724c4b8b346bb0aa11bea4e9c7",
       "size": 716599
     },
     {
       "path": "mods/sodium-neoforge-0.8.15+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/sodium-neoforge-0.8.15%2Bmc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/sodium-neoforge-0.8.15%2Bmc1.21.1.jar",
       "sha1": "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e",
       "size": 1298426
     },
     {
       "path": "mods/sophisticatedcore-1.21.1-1.5.46.2518.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/sophisticatedcore-1.21.1-1.5.46.2518.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/sophisticatedcore-1.21.1-1.5.46.2518.jar",
       "sha1": "6a176ae90d818da14abb7da22289ecce78ffa021",
       "size": 1881495
     },
     {
       "path": "mods/sorted-neoforge-0.3.0-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/sorted-neoforge-0.3.0-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/sorted-neoforge-0.3.0-1.21.1.jar",
       "sha1": "eae62538a716ea3fa9f04a17794445f0e6fb59ce",
       "size": 6657277
     },
     {
       "path": "mods/spatial-gui-1.13.2+1.21.1-neoforge.jar.disabled",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/spatial-gui-1.13.2%2B1.21.1-neoforge.jar.disabled",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/spatial-gui-1.13.2%2B1.21.1-neoforge.jar.disabled",
       "sha1": "0d23bf54d16329e02a74e6e89d25f04a668ef034",
       "size": 307510
     },
     {
       "path": "mods/Stellarity-3.1.0.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/Stellarity-3.1.0.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/Stellarity-3.1.0.jar",
       "sha1": "9e126353adcd468c56ce213a9531b18c7194559f",
       "size": 12889388
     },
     {
       "path": "mods/studious-keybinds-neoforge-1.21.1-1.0.8-beta.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/studious-keybinds-neoforge-1.21.1-1.0.8-beta.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/studious-keybinds-neoforge-1.21.1-1.0.8-beta.1.jar",
       "sha1": "774dae2a81ba825edd5decde37f466b052aeeb5e",
       "size": 50696
     },
     {
       "path": "mods/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
       "sha1": "886b352836f2453ed73e6b7b3142fdf34a6cdd72",
       "size": 3477966
     },
     {
       "path": "mods/Terralith_1.21.1_v2.6.2_Neoforge.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/Terralith_1.21.1_v2.6.2_Neoforge.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/Terralith_1.21.1_v2.6.2_Neoforge.jar",
       "sha1": "d4a9fe71b841f70edfb4b280f9bf5c58e4a28224",
       "size": 2814865
     },
     {
       "path": "mods/tw-decorative-food-1.21.1-2.0.1-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/tw-decorative-food-1.21.1-2.0.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/tw-decorative-food-1.21.1-2.0.1-neoforge.jar",
       "sha1": "2da059b31b5e8e584462fd0266fc8540f6f69d8c",
       "size": 431554
     },
     {
       "path": "mods/untitledduckmod-1.7.1-neoforge-1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/untitledduckmod-1.7.1-neoforge-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/untitledduckmod-1.7.1-neoforge-1.21.1.jar",
       "sha1": "9cf58cd8b8e7cd407ebc2dcb77d9e652a0deb71d",
       "size": 330757
     },
     {
       "path": "mods/wakes-1.21.1-NeoForge-1.4.1.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/wakes-1.21.1-NeoForge-1.4.1.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/wakes-1.21.1-NeoForge-1.4.1.jar",
       "sha1": "e55b63465e733b0faee50c9c336b82a5bca857a8",
       "size": 222430
     },
     {
       "path": "mods/waystones-neoforge-1.21.1-21.1.48.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/waystones-neoforge-1.21.1-21.1.48.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/waystones-neoforge-1.21.1-21.1.48.jar",
       "sha1": "0ae4ae9ae6622e9dfca22cf611f995b0d5468919",
       "size": 1254655
     },
     {
       "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar",
       "sha1": "fe270c9f6e0a8142cf316944087f5109cef08bbb",
       "size": 1118651
     },
     {
       "path": "mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/mods/YungsApi-1.21.1-NeoForge-5.1.9.jar",
       "sha1": "2c4b740c8ad27bbcb2a21b85b64f011b809aed91",
       "size": 413763
     },
     {
       "path": "resourcepacks/Better-Leaves-9.6.zip",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/resourcepacks/Better-Leaves-9.6.zip",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/resourcepacks/Better-Leaves-9.6.zip",
       "sha1": "fa3a961b82a9f15a4e80b1f7f021bc121649f073",
       "size": 1977146
     },
     {
       "path": "resourcepacks/Dramatic Skys Demo 1.5.3.36.6.zip",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/resourcepacks/Dramatic%20Skys%20Demo%201.5.3.36.6.zip",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/resourcepacks/Dramatic%20Skys%20Demo%201.5.3.36.6.zip",
       "sha1": "8953223ba4d04261917b2e29bdcc1841297a5efa",
       "size": 13912171
     },
     {
       "path": "resourcepacks/FA+All_Extensions-v1.10.2.zip",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/resourcepacks/FA%2BAll_Extensions-v1.10.2.zip",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/resourcepacks/FA%2BAll_Extensions-v1.10.2.zip",
       "sha1": "1783bd438cd4b4eb11ae450efb86f007303ece24",
       "size": 551933
     },
     {
       "path": "resourcepacks/Fancy Crops v1.3.zip",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/resourcepacks/Fancy%20Crops%20v1.3.zip",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/resourcepacks/Fancy%20Crops%20v1.3.zip",
       "sha1": "788e5169eb064b696b2e20d4c5d998cceb387a2e",
       "size": 92779
     },
     {
       "path": "resourcepacks/Fluid & Foolish 1.0.1.zip",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/resourcepacks/Fluid%20%26%20Foolish%201.0.1.zip",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/resourcepacks/Fluid%20%26%20Foolish%201.0.1.zip",
       "sha1": "45a52f5456bc56686e1587dcc182c3e4601baec8",
       "size": 1881476
     },
     {
       "path": "resourcepacks/FreshAnimations_v1.11.2_1.20+.zip",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/resourcepacks/FreshAnimations_v1.11.2_1.20%2B.zip",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/resourcepacks/FreshAnimations_v1.11.2_1.20%2B.zip",
       "sha1": "c0f564f3b9c12762923015eefad53edbdbbd3d96",
       "size": 742790
     },
     {
       "path": "shaderpacks/Sildur's Vibrant Shaders v2.03 Extreme.zip",
-      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/3649bc5ec29f52541b035ec84b835e0633380679/pack/shaderpacks/Sildur's%20Vibrant%20Shaders%20v2.03%20Extreme.zip",
+      "url": "https://raw.githubusercontent.com/theosauzeat-sys/modkopain/7a27ff0dd35f22fedee1974c3a1ace5fd42be942/pack/shaderpacks/Sildur's%20Vibrant%20Shaders%20v2.03%20Extreme.zip",
       "sha1": "00d4d675766b0ea790fe5814ed9e7c73c0833ed1",
       "size": 251454
     }
